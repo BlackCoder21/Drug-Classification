@@ -1,9 +1,5 @@
 # Drug Classification - CI/CD with GitHub Actions
 
-[![CI](https://github.com/YourUserName/Drug-Classification/actions/workflows/ci.yml/badge.svg)](https://github.com/YourUserName/Drug-Classification/actions/workflows/ci.yml)
-[![Continuous Deployment](https://github.com/YourUserName/Drug-Classification/actions/workflows/cd.yml/badge.svg)](https://github.com/YourUserName/Drug-Classification/actions/workflows/cd.yml)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YourUserName/Drug-Classification/blob/main/notebook.ipynb)
-
 Learn how to automate data preprocessing, model training, evaluation, versioning, and deployment for a **Drug Classification** task using **GitHub Actions**. This project is a complete **MLOps workflow** for production-ready machine learning.
 
 ---
